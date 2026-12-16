@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Dunkel",
+  "settings": {
+    "color": {
+      "palette": [
+        { "slug": "base", "name": "Hintergrund", "color": "#111418" },
+        { "slug": "contrast", "name": "Text", "color": "#f2f4f7" },
+        { "slug": "accent", "name": "Akzent", "color": "#7db2ff" },
+        { "slug": "muted", "name": "Gedaempft", "color": "#1c2128" }
+      ]
+    }
+  }
+}

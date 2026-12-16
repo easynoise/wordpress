@@ -12,5 +12,9 @@ Schlankes Block-Theme mit klarer Typografie.
 Klarsicht ist ein Full-Site-Editing-Theme ohne Ballast. Farben, Schriften und Layout lassen sich im Website-Editor anpassen.
 
 == Changelog ==
+= 0.2.0 =
+* Drei Block-Patterns (Hero, Preise, Call to Action)
+* Stilvariante "Dunkel"
+
 = 0.1.0 =
 * Erste Version
